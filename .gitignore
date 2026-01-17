@@ -1,0 +1,17 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+*.pyc 
+.ipynb_checkpoints/ 
+ECHO is on.
+# Data files 
+*.csv 
+*.pkl 
+ECHO is on.
+# Environment 
+venv/ 
+.env 
+ECHO is on.
+# OS 
+.DS_Store 
+Thumbs.db 
